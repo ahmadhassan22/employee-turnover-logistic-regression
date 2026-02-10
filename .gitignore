@@ -1,0 +1,10 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Anaconda / Jupyter internal
+.virtual_documents/
+anaconda_projects/
+
+# OS
+.DS_Store
+Thumbs.db
